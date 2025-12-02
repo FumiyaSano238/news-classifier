@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIニュース分類アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📰 AIニュース分類アプリ</h1>
+
+        <!-- カテゴリ選択 -->
+        <div class="category-buttons">
+            <button onclick="loadNews('business')" class="category-btn">
+                💼 ビジネス・経済
+            </button>
+            <button onclick="loadNews('sports')" class="category-btn">
+                ⚽ スポーツ
+            </button>
+            <button onclick="loadNews('entertainment')" class="category-btn">
+                🎬 エンターテイメント
+            </button>
+        </div>
+
+        <!-- ローディング表示 -->
+        <div id="loading" class="loading" style="display: none;">
+            読み込み中...
+        </div>
+
+        <!-- ニュース一覧 -->
+        <div id="news-container" class="news-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
